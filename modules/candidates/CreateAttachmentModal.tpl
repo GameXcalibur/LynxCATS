@@ -24,7 +24,7 @@
         </form>
     <?php } else { ?>
         <?php if(isset($this->resumeText) && $this->resumeText == ''): ?>
-            <p>The file has been successfully attached, but OpenCATS was unable to index the resume keywords to make the document searchable.  The file format may be unsupported by OpenCATS.</p>
+            <p>The file has been successfully attached, but LynxATS was unable to index the resume keywords to make the document searchable. The file format may be unsupported by LynxATS.</p>
         <?php else: ?>
             <p>The file has been successfully attached.</p>
         <?php endif; ?>

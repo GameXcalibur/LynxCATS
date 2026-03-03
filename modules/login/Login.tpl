@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html>
     <head>
-        <title>opencats - Login</title>
+        <title>LynxATS - Login</title>
         <meta http-equiv="Content-Type" content="text/html; charset=<?php echo(HTML_ENCODING); ?>" />
         <style type="text/css" media="all">@import "modules/login/login.css";</style>
         <script type="text/javascript" src="js/lib.js"></script>
@@ -108,7 +108,7 @@
 <p>
 	&nbsp;</p>  
 
-	<span style="font-size: 12px;"><a href="http://forums.opencats.org ">opencats support forum</a></span>
+	<span style="font-size: 12px;"><a href="http://lynxsolve.com">LynxATS support</a></span>
 	           <div id="login">
                 <?php if (!empty($this->message)): ?>
                     <div>
@@ -122,7 +122,7 @@
 	</div>
 	  <div id="footerBlock">
                 <span class="footerCopyright"><?php echo(COPYRIGHT_HTML); ?></span>
-                Based upon original work and Powered by <a href="http://www.opencats.org" target="_blank">OpenCATS</a>.</div>
+                <a href="http://lynxsolve.com" target="_blank">LynxATS</a></div>
             </div>
         </div>
 
